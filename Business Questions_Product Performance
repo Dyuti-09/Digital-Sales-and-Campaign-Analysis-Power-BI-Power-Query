@@ -1,0 +1,27 @@
+Which product categories drive the business?
+Compares categories across Sales, Units Sold, Orders, and Customer Reach to show where revenue and customer demand concentrate.
+--------------------------------------------------------------------------------------------------------------------------------------
+Are volume and revenue aligned?
+Helps spot categories that move high unit volume at low revenue per unit versus high-ticket categories with lower volume.
+-------------------------------------------------------------------------------------------------------------------------------------
+How is sales momentum trending over time?
+Tracks historical performance to distinguish seasonal peaks and troughs from sustained growth or slowdown.
+-------------------------------------------------------------------------------------------------------------------------------------
+How does a specific category, product, or channel perform in isolation?
+Uses slicers (Category, Product, Channel) to diagnose whether growth or decline is broad-based or tied to a single channel or item.
+--------------------------------------------------------------------------------------------------------------------------------------
+Which specific products lead or drag down performance?
+Isolates the Top 5 value drivers and Bottom 5 underperformers to guide merchandising focus, promotions, or inventory adjustments.
+-------------------------------------------------------------------------------------------------------------------------------------
+Why is a product underperforming or losing value?
+Enables right-click drill-through to the Cost Analysis page to check whether weak performance stems from cost drivers, margin pressure, or quality/return/refund issues hurting net revenue.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+How did each product perform this month versus last month and year-to-date?
+Pairs Current Month, Previous Month, MoM % growth, and Cumulative/YTD totals in a granular matrix.
+------------------------------------------------------------------------------------------------------------------------------------------
+Which products are accelerating, stalling, or shrinking?
+Classifies products into High Growth, Fair Growth, or Declining segments to prioritize action.
+----------------------------------------------------------------------------------------------------------------------------------------------
+Does a product's growth story change depending on the KPI?
+Lets stakeholders switch dynamically between Sales, Units Sold, Customers, and Orders (for example, checking whether unit growth is backed by repeat customer reach or driven by a narrow buyer base).
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
